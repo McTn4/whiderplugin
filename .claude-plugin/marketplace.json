@@ -1,0 +1,24 @@
+{
+  "name": "whiderplugin",
+  "owner": {
+    "name": "McTn4"
+  },
+  "metadata": {
+    "description": "El plugin de WHIDER para Claude Code: tus tareas de WHIDER en Claude."
+  },
+  "plugins": [
+    {
+      "name": "whider",
+      "displayName": "WHIDER",
+      "source": "./",
+      "description": "Gestiona tus tareas de WHIDER desde Claude: resumen del día, crear, editar, completar y borrar tareas, categorías y progreso, con tu propia cuenta. Incluye habilidades para planificar el día, la revisión semanal y pasar un texto a tareas.",
+      "author": {
+        "name": "McTn4"
+      },
+      "category": "productivity",
+      "keywords": ["whider", "tareas", "tasks", "to-do", "productividad", "productivity"],
+      "homepage": "https://whider-red.vercel.app",
+      "repository": "https://github.com/McTn4/whiderplugin"
+    }
+  ]
+}

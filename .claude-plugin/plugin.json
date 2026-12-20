@@ -1,0 +1,14 @@
+{
+  "name": "whider",
+  "displayName": "WHIDER",
+  "version": "1.0.0",
+  "description": "Gestiona tus tareas de WHIDER desde Claude: el resumen del día, crear, editar, completar y borrar tareas, categorías y tu progreso, sincronizado al momento con el móvil y el ordenador. Conecta con el servidor MCP de WHIDER (https://whider-red.vercel.app/mcp) entrando con tu propia cuenta, y trae tres habilidades: planificar el día, la revisión semanal y pasar un texto a tareas.",
+  "author": {
+    "name": "McTn4",
+    "url": "https://github.com/McTn4"
+  },
+  "homepage": "https://whider-red.vercel.app",
+  "repository": "https://github.com/McTn4/whiderplugin",
+  "privacyPolicyUrl": "https://whider-red.vercel.app/privacidad/",
+  "keywords": ["whider", "tareas", "tasks", "to-do", "productividad", "productivity", "planificacion", "mcp"]
+}

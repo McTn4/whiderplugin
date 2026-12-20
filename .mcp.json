@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "whider": {
+      "type": "http",
+      "url": "https://whider-red.vercel.app/mcp"
+    }
+  }
+}
