@@ -19,8 +19,9 @@ Este repositorio es el **plugin de WHIDER para Claude** y su propio marketplace.
 
 Antes de cambiar varias tareas o de borrar algo, Claude te enseña lo que va a hacer y te pregunta.
 
-En la app de WHIDER, **Ajustes → Claude** tiene los pasos para conectarlo, la dirección para copiar y un botón que
-abre Claude. Ahí ves si está conectado (desde cuándo y cuándo lo usó por última vez) y lo desconectas al momento.
+Con la próxima versión de la app de WHIDER (la siguiente a la 1.0), **Ajustes → Claude** tendrá los pasos para
+conectarlo, la dirección para copiar y un botón que abre Claude. Ahí verás si está conectado (desde cuándo y cuándo lo
+usó por última vez) y lo desconectarás al momento.
 
 ## Instalar en Claude Code
 
@@ -80,10 +81,11 @@ Sin ellas, el conector ya funciona; con ellas, Claude planifica y revisa con el 
 - El servidor no guarda tus tareas ni tiene una llave maestra de la base de datos: trabaja con tu propia sesión y las
   mismas reglas de seguridad que la app. El permiso que recibe Claude va cifrado y caduca si no se usa en 90 días. En
   tu cuenta de WHIDER solo se apunta qué programa conectaste, desde cuándo y cuándo lo usó por última vez.
-- Desconectar: en la app de WHIDER, **Ajustes → Claude → Desconectar Claude** (corta el acceso al momento). Para quitar
-  también el conector: en [tus conectores de Claude](https://claude.ai/customize/connectors/yours), menú **⋯** de
-  WHIDER; en Claude Code, `claude plugin uninstall whider` (o `claude mcp remove whider` si solo añadiste el conector).
-- Si conectaste WHIDER antes de que existiera Ajustes → Claude, Claude te pedirá conectar otra vez (una sola vez).
+- Desconectar: en [tus conectores de Claude](https://claude.ai/customize/connectors/yours), menú **⋯** de WHIDER; en
+  Claude Code, `claude plugin uninstall whider` (o `claude mcp remove whider` si solo añadiste el conector). Con la
+  próxima versión de la app, también en WHIDER: **Ajustes → Claude → Desconectar Claude** (corta el acceso al momento).
+- Si conectaste WHIDER el primer día (20 de diciembre de 2026), puede que Claude te pida conectar otra vez (una sola
+  vez).
 - [Política de privacidad de WHIDER](https://whider-red.vercel.app/privacidad/) · [en inglés](https://whider-red.vercel.app/privacy/).
 
 ## Para desarrolladores
